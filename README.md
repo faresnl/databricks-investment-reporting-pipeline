@@ -2,7 +2,7 @@
 
 An end-to-end educational data engineering project for insurance investment reporting, using Databricks, PySpark, SQL, Delta Lake and Unity Catalog.
 
-[Explore the interactive demo](docs/index.html) (enable GitHub Pages for a public browser experience).
+[Explore the interactive demo](https://faresnl.github.io/databricks-investment-reporting-pipeline/) (enable GitHub Pages for a public browser experience).
 
 ## Business objective
 
