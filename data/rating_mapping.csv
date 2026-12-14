@@ -1,0 +1,21 @@
+RATING_CODE;RATING_NUMERIC;RATING_CATEGORY
+AAA;1;Investment Grade
+AA+;2;Investment Grade
+AA;3;Investment Grade
+AA-;4;Investment Grade
+A+;5;Investment Grade
+A;6;Investment Grade
+A-;7;Investment Grade
+BBB+;8;Investment Grade
+BBB;9;Investment Grade
+BBB-;10;Investment Grade
+BB+;11;High Yield
+BB;12;High Yield
+BB-;13;High Yield
+B+;14;High Yield
+B;15;High Yield
+B-;16;High Yield
+CCC;17;Distressed
+CC;18;Distressed
+C;19;Distressed
+D;20;Default
